@@ -1,6 +1,3 @@
-# student-record-management-bst
-Student Record Management System using Binary Search Tree in C
-
 # Student Record Management System Using BST
 
 A menu-driven Student Record Management System developed using the C programming language and Binary Search Tree (BST).
